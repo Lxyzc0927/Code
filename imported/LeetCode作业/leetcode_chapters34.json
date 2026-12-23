@@ -1,0 +1,72 @@
+[
+  {
+    "id": 53,
+    "chapter": "第三章",
+    "title": "最大子数组和",
+    "slug": "maximum-subarray",
+    "method": "维护以当前位置结尾的最大连续子数组和，每次选择延续前一段或从当前元素重新开始，并记录全局最大值。时间复杂度 O(n)，额外空间复杂度 O(1)。",
+    "code": "class Solution {\npublic:\n    int maxSubArray(vector<int>& nums) {\n        // 初始化为首元素，正确处理数组全为负数的情况。\n        int current = nums[0], answer = nums[0];\n        for (int i = 1; i < nums.size(); ++i) {\n            // 选择延续前一段，或从当前元素开始新的一段。\n            current = max(nums[i], current + nums[i]);\n            answer = max(answer, current);\n        }\n        return answer;\n    }\n};",
+    "submission": "https://leetcode.cn/problems/maximum-subarray/submissions/755691682/",
+    "passed": "210 / 210"
+  },
+  {
+    "id": 152,
+    "chapter": "第三章",
+    "title": "乘积最大子数组",
+    "slug": "maximum-product-subarray",
+    "method": "同时维护以当前位置结尾的最大乘积和最小乘积。当前元素为负数时，最大、最小乘积的作用互换；再用当前元素更新两者及全局答案。时间复杂度 O(n)，额外空间复杂度 O(1)。",
+    "code": "class Solution {\npublic:\n    int maxProduct(vector<int>& nums) {\n        int high = nums[0], low = nums[0], answer = nums[0];\n        for (int i = 1; i < nums.size(); ++i) {\n            int x = nums[i];\n            // 负数会使最大乘积与最小乘积的作用互换。\n            if (x < 0) swap(high, low);\n            // 可以延续原子数组，也可以从当前元素重新开始。\n            high = max(x, high * x);\n            low = min(x, low * x);\n            answer = max(answer, high);\n        }\n        return answer;\n    }\n};",
+    "submission": "https://leetcode.cn/problems/maximum-product-subarray/submissions/755692491/",
+    "passed": "192 / 192"
+  },
+  {
+    "id": 826,
+    "chapter": "第四章",
+    "title": "安排工作以达到最大收益",
+    "slug": "most-profit-assigning-work",
+    "method": "将工作按难度排序，将工人按能力排序。依次处理工人，用一个指针纳入所有能完成的工作，并维护这些工作中的最大收益。设工作数为 n、工人数为 m，时间复杂度 O(n log n + m log m)，额外空间复杂度 O(n + log m)。",
+    "code": "class Solution {\npublic:\n    int maxProfitAssignment(vector<int>& difficulty,\n                            vector<int>& profit,\n                            vector<int>& worker) {\n        vector<pair<int, int>> jobs;\n        for (int i = 0; i < difficulty.size(); ++i)\n            jobs.emplace_back(difficulty[i], profit[i]);\n        sort(jobs.begin(), jobs.end());\n        sort(worker.begin(), worker.end());\n        int j = 0, best = 0, answer = 0;\n        for (int ability : worker) {\n            // 纳入当前工人能够完成的所有工作，维护最高收益。\n            while (j < jobs.size() && jobs[j].first <= ability) {\n                best = max(best, jobs[j].second);\n                ++j;\n            }\n            // 同一工作可由不同工人重复完成。\n            answer += best;\n        }\n        return answer;\n    }\n};",
+    "submission": "https://leetcode.cn/problems/most-profit-assigning-work/submissions/755692734/",
+    "passed": "60 / 60"
+  },
+  {
+    "id": 11,
+    "chapter": "第四章",
+    "title": "盛最多水的容器",
+    "slug": "container-with-most-water",
+    "method": "用左右双指针从数组两端开始，计算当前面积并移动较短的一端。固定短边时，缩小宽度无法得到更大面积，因此可以排除该短边。时间复杂度 O(n)，额外空间复杂度 O(1)。",
+    "code": "class Solution {\npublic:\n    int maxArea(vector<int>& height) {\n        int left = 0, right = height.size() - 1, answer = 0;\n        while (left < right) {\n            int area = min(height[left], height[right]) * (right - left);\n            answer = max(answer, area);\n            // 水位由短边决定，移动短边才可能增大面积。\n            if (height[left] < height[right]) ++left;\n            else --right;\n        }\n        return answer;\n    }\n};",
+    "submission": "https://leetcode.cn/problems/container-with-most-water/submissions/755693064/",
+    "passed": "65 / 65"
+  },
+  {
+    "id": 55,
+    "chapter": "第四章",
+    "title": "跳跃游戏",
+    "slug": "jump-game",
+    "method": "从左到右维护当前能够到达的最远下标。如果当前位置超出最远下标，则无法到达终点；否则用当前位置的跳跃长度更新范围。时间复杂度 O(n)，额外空间复杂度 O(1)。",
+    "code": "class Solution {\npublic:\n    bool canJump(vector<int>& nums) {\n        int farthest = 0;\n        for (int i = 0; i < nums.size(); ++i) {\n            // 当前位置都无法到达，后面的位置也不可能到达。\n            if (i > farthest) return false;\n            farthest = max(farthest, i + nums[i]);\n            if (farthest >= nums.size() - 1) return true;\n        }\n        return true;\n    }\n};",
+    "submission": "https://leetcode.cn/problems/jump-game/submissions/755693662/",
+    "passed": "178 / 178"
+  },
+  {
+    "id": 45,
+    "chapter": "第四章",
+    "title": "跳跃游戏 II",
+    "slug": "jump-game-ii",
+    "method": "将一次跳跃可达的下标看作一层。扫描本层时维护下一层的最远边界，扫描到本层末尾时增加一次跳跃并更新边界。题目保证终点可达。时间复杂度 O(n)，额外空间复杂度 O(1)。",
+    "code": "class Solution {\npublic:\n    int jump(vector<int>& nums) {\n        int end = 0, farthest = 0, steps = 0;\n        // 到达末尾即完成，不在最后一个位置额外计数。\n        for (int i = 0; i < (int)nums.size() - 1; ++i) {\n            farthest = max(farthest, i + nums[i]);\n            if (i == end) {\n                // 扫完当前跳跃范围，进入下一次跳跃的范围。\n                ++steps;\n                end = farthest;\n            }\n        }\n        return steps;\n    }\n};",
+    "submission": "https://leetcode.cn/problems/jump-game-ii/submissions/755694038/",
+    "passed": "111 / 111"
+  },
+  {
+    "id": 135,
+    "chapter": "第四章",
+    "title": "分发糖果",
+    "slug": "candy",
+    "method": "先从左到右扫描，满足评分高于左邻居时糖果更多；再从右到左扫描，满足评分高于右邻居时糖果更多，并保留已有分配中的较大值。时间复杂度 O(n)，额外空间复杂度 O(n)。",
+    "code": "class Solution {\npublic:\n    int candy(vector<int>& ratings) {\n        int n = ratings.size();\n        vector<int> candies(n, 1);\n        // 先满足与左邻居的关系。\n        for (int i = 1; i < n; ++i) {\n            if (ratings[i] > ratings[i - 1])\n                candies[i] = candies[i - 1] + 1;\n        }\n        // 再满足与右邻居的关系，并保留左侧约束。\n        for (int i = n - 2; i >= 0; --i) {\n            if (ratings[i] > ratings[i + 1])\n                candies[i] = max(candies[i], candies[i + 1] + 1);\n        }\n        int answer = 0;\n        for (int count : candies) answer += count;\n        return answer;\n    }\n};",
+    "submission": "https://leetcode.cn/problems/candy/submissions/755694504/",
+    "passed": "1006 / 1006"
+  }
+]

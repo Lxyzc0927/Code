@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B51A282A-DA1C-4DEF-8A3A-27FC36B08304}|\u83DC\u5355\\\u83DC\u5355.vcxproj|C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u83DC\u5355\\\u83DC\u5355.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B51A282A-DA1C-4DEF-8A3A-27FC36B08304}|\u83DC\u5355\\\u83DC\u5355.vcxproj|solutionrelative:\u83DC\u5355\\\u83DC\u5355.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510C6C9D-F062-4011-80C7-4CDB44BD6035}|\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.vcxproj|C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{510C6C9D-F062-4011-80C7-4CDB44BD6035}|\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.vcxproj|solutionrelative:\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0417C5B-7692-4530-ACB2-8F0B94E9E647}|7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.vcxproj|C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F0417C5B-7692-4530-ACB2-8F0B94E9E647}|7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.vcxproj|solutionrelative:7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4810A738-E9F7-40F7-BF61-657A4D5E14CE}|\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.vcxproj|C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4810A738-E9F7-40F7-BF61-657A4D5E14CE}|\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.vcxproj|solutionrelative:\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0DE8661-5D94-4605-A97F-25CC851A4B46}|\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.vcxproj|C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0DE8661-5D94-4605-A97F-25CC851A4B46}|\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.vcxproj|solutionrelative:\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78931AEA-5DDA-425E-A477-DDD5C6071354}|\u9636\u4E58\\\u9636\u4E58.vcxproj|C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u9636\u4E58\\\u9636\u4E58.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{78931AEA-5DDA-425E-A477-DDD5C6071354}|\u9636\u4E58\\\u9636\u4E58.vcxproj|solutionrelative:\u9636\u4E58\\\u9636\u4E58.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52DE2A2B-6365-4508-B9AC-15D318606013}|\u6700\u5927\u516C\u7EA6\u6570\\\u6700\u5927\u516C\u7EA6\u6570.vcxproj|D:\\\u7EDD\u5BC6\u6587\u4EF6\\\u5DF2\u88AB\u75C5\u6BD2\u9690\u85CF\\\u5176\u4ED6\\\u7B97\u6CD5\u90E8\u5206\\\u7B2C4\u7AE0 \u9012\u5F52\u7B97\u6CD5\\5.\u6C42\u6700\u5927\u516C\u7EA6\u6570\\gcdmax.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u83DC\u5355.cpp",
+              "DocumentMoniker": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u83DC\u5355\\\u83DC\u5355.cpp",
+              "RelativeDocumentMoniker": "\u83DC\u5355\\\u83DC\u5355.cpp",
+              "ToolTip": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u83DC\u5355\\\u83DC\u5355.cpp",
+              "RelativeToolTip": "\u83DC\u5355\\\u83DC\u5355.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T12:43:49.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u65E5\u671F\u663E\u793A.cpp",
+              "DocumentMoniker": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.cpp",
+              "RelativeDocumentMoniker": "\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.cpp",
+              "ToolTip": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.cpp",
+              "RelativeToolTip": "\u65E5\u671F\u663E\u793A\\\u65E5\u671F\u663E\u793A.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T12:18:09.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "\u81EA\u52A8\u51FA\u9898.cpp",
+              "DocumentMoniker": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.cpp",
+              "RelativeDocumentMoniker": "\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.cpp",
+              "ToolTip": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.cpp",
+              "RelativeToolTip": "\u81EA\u52A8\u51FA\u9898\\\u81EA\u52A8\u51FA\u9898.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T12:07:08.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u4E8C\u5206\u6CD5.cpp",
+              "DocumentMoniker": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.cpp",
+              "RelativeDocumentMoniker": "\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.cpp",
+              "ToolTip": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.cpp",
+              "RelativeToolTip": "\u4E8C\u5206\u6CD5\\\u4E8C\u5206\u6CD5.cpp",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T12:02:15.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "\u9636\u4E58.cpp",
+              "DocumentMoniker": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u9636\u4E58\\\u9636\u4E58.cpp",
+              "RelativeDocumentMoniker": "\u9636\u4E58\\\u9636\u4E58.cpp",
+              "ToolTip": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\\u9636\u4E58\\\u9636\u4E58.cpp",
+              "RelativeToolTip": "\u9636\u4E58\\\u9636\u4E58.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T12:01:54.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "7\u7684\u4E2A\u6570.cpp",
+              "DocumentMoniker": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.cpp",
+              "RelativeDocumentMoniker": "7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.cpp",
+              "ToolTip": "C:\\Users\\twili\\OneDrive\\Desktop\\\u7F16\u7A0B\\2024.10.17 \u7A0B\u5E8F\u8BBE\u8BA1\u4F5C\u4E1A\\7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.cpp",
+              "RelativeToolTip": "7\u7684\u4E2A\u6570\\7\u7684\u4E2A\u6570.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T12:01:07.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "gcdmax.cpp",
+              "DocumentMoniker": "D:\\\u7EDD\u5BC6\u6587\u4EF6\\\u5DF2\u88AB\u75C5\u6BD2\u9690\u85CF\\\u5176\u4ED6\\\u7B97\u6CD5\u90E8\u5206\\\u7B2C4\u7AE0 \u9012\u5F52\u7B97\u6CD5\\5.\u6C42\u6700\u5927\u516C\u7EA6\u6570\\gcdmax.cpp",
+              "ToolTip": "D:\\\u7EDD\u5BC6\u6587\u4EF6\\\u5DF2\u88AB\u75C5\u6BD2\u9690\u85CF\\\u5176\u4ED6\\\u7B97\u6CD5\u90E8\u5206\\\u7B2C4\u7AE0 \u9012\u5F52\u7B97\u6CD5\\5.\u6C42\u6700\u5927\u516C\u7EA6\u6570\\gcdmax.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T11:55:15.04Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
